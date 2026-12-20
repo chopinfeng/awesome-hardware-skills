@@ -943,6 +943,7 @@ MCP servers that run on the microcontroller or SBC itself, so the device is the 
 - [AnterCreeper/keyscope-mcp](https://github.com/AnterCreeper/keyscope-mcp) - Pure-Python MCP service that controls Keysight EDUX1052G oscilloscopes over USBTMC through a single compact-DSL tool returning waveforms, data and screenshots. (★0 · 2026-05)
 - [clarholm/NanoVNA-MCP](https://github.com/clarholm/NanoVNA-MCP) - MCP server for the NanoVNA-H4 vector network analyzer over serial that sweeps antennas and measures bandwidth and impedance, bundled with a skill that produces SWR and Smith chart PDF reports. (★0 · 2026-03)
 - [createskyblue/Yingjia_EMK850_low-power_analyzer_MCP](https://github.com/createskyblue/Yingjia_EMK850_low-power_analyzer_MCP) - Reverse-engineered serial driver, CLI and MCP server for the Yingjia EMK850+ low-power analyzer that automates µA/µW power capture and programmable supply control. (★2 · 2026-08)
+- [raydeoliveira/pdprobe](https://github.com/raydeoliveira/pdprobe) - Reads voltage and current from a Power-Z KM003C or FNIRSI FNB58 on macOS and Linux, with free readings and paid support for live PPS requests. (★0 · 2026-12)
 
 ### Cameras (MCP)
 
@@ -986,6 +987,7 @@ MCP servers that run on the microcontroller or SBC itself, so the device is the 
 - [bsu-tool/bsu-tool](https://github.com/bsu-tool/bsu-tool) - "Behavioral Sleuth for USB": capture, decode and analyse USB protocols on Linux, as a CLI and an MCP server. (★5 · 2026-08)
 - [elgatosf/elgato-mcp-server](https://github.com/elgatosf/elgato-mcp-server) - Elgato's official MCP for automating its apps. (official · ★10 · 2026-09)
 - [sunasaji/mcp-serial-hid-kvm](https://github.com/sunasaji/mcp-serial-hid-kvm) - CH9329 USB-HID plus HDMI capture: an agent drives a physical PC as a KVM, with OCR. (★4 · 2026-04)
+- [raydeoliveira/uvcpipe](https://github.com/raydeoliveira/uvcpipe) - Captures boot screens for free through a UVC HDMI capture card and sends keystrokes and mouse input through a CH9329 bridge with Pro. (★0 · 2026-12)
 - [yindia/qmkmcp](https://github.com/yindia/qmkmcp) - Any QMK / VIA keyboard over raw HID: lighting, keymaps, macros. (★0 · 2026-08)
 - [Kevin-HYX/kvmctl](https://github.com/Kevin-HYX/kvmctl) - V4L2 plus USB-gadget HID KVM control service on an Orange Pi, CLI and MCP. (★0 · 2026-09)
 - [mantis5x5/kvm-automation](https://github.com/mantis5x5/kvm-automation) - MCP server, CLI and skills for out-of-band automation of GLKVM, PiKVM and TinyPilot IP-KVMs via HDMI capture and USB HID. (★18 · 2026-08)

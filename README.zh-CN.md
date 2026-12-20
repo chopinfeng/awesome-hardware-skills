@@ -939,6 +939,7 @@ Agent 在运行时调用的工具服务器。目前对这个领域最好的综�
 - [AnterCreeper/keyscope-mcp](https://github.com/AnterCreeper/keyscope-mcp) - 纯 Python MCP 服务，经 USBTMC 通过单个紧凑 DSL 工具控制 Keysight EDUX1052G 示波器，返回波形、数据和截图。(★0 · 2026-05)
 - [clarholm/NanoVNA-MCP](https://github.com/clarholm/NanoVNA-MCP) - 面向 NanoVNA-H4 矢量网络分析仪的串口 MCP server，可扫描天线并测量带宽与阻抗，附带生成 SWR 与史密斯圆图 PDF 报告的 skill。(★0 · 2026-03)
 - [createskyblue/Yingjia_EMK850_low-power_analyzer_MCP](https://github.com/createskyblue/Yingjia_EMK850_low-power_analyzer_MCP) - 逆向 Yingjia EMK850+ 低功耗分析仪串口协议的驱动、CLI 与 MCP server，可自动化 µA/µW 级功耗采集和可编程电源控制。(★2 · 2026-08)
+- [raydeoliveira/pdprobe](https://github.com/raydeoliveira/pdprobe) - 在 macOS 和 Linux 上可免费读取 Power-Z KM003C 或 FNIRSI FNB58 测得的 USB-C 电压和电流，向充电器发送 PPS 请求需使用 Pro 版。(★0 · 2026-12)
 
 ### 摄像头（MCP）
 
@@ -982,6 +983,7 @@ Agent 在运行时调用的工具服务器。目前对这个领域最好的综�
 - [bsu-tool/bsu-tool](https://github.com/bsu-tool/bsu-tool) - "Behavioral Sleuth for USB"：在 Linux 上抓取、解码与分析 USB 协议，同时提供 CLI 与 MCP server。(★5 · 2026-08)
 - [elgatosf/elgato-mcp-server](https://github.com/elgatosf/elgato-mcp-server) - Elgato 官方用于自动化其应用的 MCP。(official · ★10 · 2026-09)
 - [sunasaji/mcp-serial-hid-kvm](https://github.com/sunasaji/mcp-serial-hid-kvm) - CH9329 USB-HID 加 HDMI 采集：Agent 像 KVM 一样操作一台真实电脑，并带 OCR。(★4 · 2026-04)
+- [raydeoliveira/uvcpipe](https://github.com/raydeoliveira/uvcpipe) - 可通过 UVC HDMI 采集卡免费截取另一台电脑的开机画面，Pro 版还可通过 CH9329 转接线发送按键和鼠标指令。(★0 · 2026-12)
 - [yindia/qmkmcp](https://github.com/yindia/qmkmcp) - 通过 raw HID 操作任意 QMK / VIA 键盘：灯光、键位、宏。(★0 · 2026-08)
 - [Kevin-HYX/kvmctl](https://github.com/Kevin-HYX/kvmctl) - 运行在香橙派上、基于 V4L2 与 USB gadget HID 的 KVM 控制服务，提供 CLI 与 MCP。(★0 · 2026-09)
 - [mantis5x5/kvm-automation](https://github.com/mantis5x5/kvm-automation) - MCP server、CLI 与 skills，通过 HDMI 采集与 USB HID 对 GLKVM、PiKVM、TinyPilot IP-KVM 进行带外自动化。(★18 · 2026-08)
