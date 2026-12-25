@@ -12,7 +12,7 @@
   - [嵌入式 Rust](#嵌入式-rust) (11)
   - [厂商 SDK](#厂商-sdk) (25)
   - [SBC / Linux](#sbc--linux) (35)
-  - [机器人](#机器人) (55)
+  - [机器人](#机器人) (56)
   - [无人机](#无人机) (19)
   - [航空航天](#航空航天) (6)
   - [边缘 AI / NPU](#边缘-ai--npu) (25)
@@ -257,7 +257,7 @@
 
 ### 机器人
 
-共 55 条。
+共 56 条。
 
 | 条目 | 是什么 | 标签 | ★ | 更新 |
 |---|---|---|---|---|
@@ -316,6 +316,7 @@
 | [enesbirlik/claude-code-robotics](https://github.com/enesbirlik/claude-code-robotics) | Claude Code skill：ROS 2 工作空间、URDF/Xacro 构建、Nav2 与 MoveIt 2 配置，以及 STM32 通过 UART 或 CAN 接入的 micro-ROS 桥接。 | coll | 2 | 2026-09 |
 | [Ranch-Hand-Robotics/rde-urdf `assets/skills/`](https://github.com/Ranch-Hand-Robotics/rde-urdf/tree/main/assets/skills) | RDE URDF 编辑器（VS Code 扩展）官方附带的 skill，涵盖 URDF/Xacro 基础、几何、Xacro 转换和 OpenSCAD 零件建模。 | coll, official | 16 | 2026-09 |
 | [coolbeevip/mujoco-skills](https://github.com/coolbeevip/mujoco-skills) | 用于构建、校验和控制 MuJoCo MJCF 机器人场景的 skill，支持可复现的无头仿真、执行器实验和强化学习环境准备。 |  | 18 | 2026-09 |
+| [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks) | 在 MuJoCo 中为小型舵机机器人寻找步态、用 100 个仿真环境测试，并生成 Arduino、ESP32 或 Raspberry Pi Pico 程序的 skill；目前只有仿真结果，尚无实机。 |  | 6 | 2026-12 |
 
 ### 无人机
 
