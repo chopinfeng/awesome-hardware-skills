@@ -307,6 +307,7 @@ Vendor-official skills are tagged `official` in place. As of the snapshot they c
 - [enesbirlik/claude-code-robotics](https://github.com/enesbirlik/claude-code-robotics) - Claude Code skills for ROS 2 workspaces, URDF/Xacro building, Nav2 and MoveIt 2 configuration, and micro-ROS bridges from STM32 over UART or CAN. (coll · ★2 · 2026-09)
 - [Ranch-Hand-Robotics/rde-urdf `assets/skills/`](https://github.com/Ranch-Hand-Robotics/rde-urdf/tree/main/assets/skills) - Skills shipped with the RDE URDF editor for VS Code covering URDF/Xacro fundamentals, geometry, Xacro conversion and OpenSCAD part modeling. (coll · official · ★16 · 2026-09)
 - [coolbeevip/mujoco-skills](https://github.com/coolbeevip/mujoco-skills) - Skill to build, validate and control MuJoCo MJCF robot scenes for reproducible headless simulation, actuator experiments and RL environment prep. (★18 · 2026-09)
+- [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks) - Skill that finds a walking gait for a small servo robot in MuJoCo, tests it in 100 simulated worlds and writes the program for an Arduino, ESP32 or Raspberry Pi Pico; simulation only, no robot built from it yet. (★6 · 2026-12)
 
 ### Drones
 
